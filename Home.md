@@ -3,7 +3,7 @@ Server.pro - Gameserver to VPS files transfer
 
 ## How to use:
 1. Run the following command on the newly created VPS' Shell:
-`wget -qO - https://raw.githubusercontent.com/nunopaiva1/gameserver-VPS/master/gsVPS-transfer.sh | bash` 
+> `wget -qO - https://raw.githubusercontent.com/nunopaiva1/gameserver-VPS/master/gsVPS-transfer.sh | bash `
 2. Create new service on VPS with the same type and version
 3. GGs
 
